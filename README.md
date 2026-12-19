@@ -10,8 +10,8 @@ command controls everything from the command line.
 ![Charge limit](https://img.shields.io/badge/charge%20limit-tested-2EA043)
 ![Calibration](https://img.shields.io/badge/calibration-tested-2EA043)
 
-**[⬇ Download AcerBatteryControl-2.3.0.zip](https://github.com/Third-Corinthian/acer-battery-control/releases/download/v2.3.0/AcerBatteryControl-2.3.0.zip)**
-(about 110 KB, no installer framework, no dependencies) · [all releases](https://github.com/Third-Corinthian/acer-battery-control/releases)
+**[⬇ Download AcerBatteryControl-2.3.0.zip](https://github.com/rak982/acer-battery-control/releases/download/v2.3.0/AcerBatteryControl-2.3.0.zip)**
+(about 110 KB, no installer framework, no dependencies) · [all releases](https://github.com/rak982/acer-battery-control/releases)
 
 > [!WARNING]
 > **Personal project, use at your own risk.** I wrote this for my own laptop and published it so that anyone can
@@ -123,7 +123,7 @@ the next person.
 
 ## Installation
 
-1. Download `AcerBatteryControl-<version>.zip` from the [Releases](https://github.com/Third-Corinthian/acer-battery-control/releases)
+1. Download `AcerBatteryControl-<version>.zip` from the [Releases](https://github.com/rak982/acer-battery-control/releases)
    page and, if you like, compare its hash with `SHA256SUMS.txt` (`Get-FileHash .\AcerBatteryControl-2.3.0.zip`).
 2. Extract the zip to any folder.
 3. Optional but recommended: from an **administrator** prompt in that folder run `acerbat probe`.

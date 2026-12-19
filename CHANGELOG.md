@@ -58,6 +58,6 @@ and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Protected data folder that rejects links and moves untrusted folders aside.
 - Dry-run mode and `scripts/verify.ps1` for automated verification without hardware access.
 
-[2.3.0]: https://github.com/Third-Corinthian/acer-battery-control/releases/tag/v2.3.0
-[2.2.0]: https://github.com/Third-Corinthian/acer-battery-control/releases/tag/v2.2.0
-[2.1.0]: https://github.com/Third-Corinthian/acer-battery-control/releases/tag/v2.1.0
+[2.3.0]: https://github.com/rak982/acer-battery-control/releases/tag/v2.3.0
+[2.2.0]: https://github.com/rak982/acer-battery-control/releases/tag/v2.2.0
+[2.1.0]: https://github.com/rak982/acer-battery-control/releases/tag/v2.1.0
